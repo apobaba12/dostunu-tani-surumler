@@ -1,8 +1,9 @@
 {
-    "version":  "1.0.3",
-    "apk":  "https://github.com/apobaba12/dostunu-tani-surumler/releases/download/v1.0.3/dostunu-tani-1.0.3.apk",
-    "notes":  [
-                  "Sanal Oda telefonda açılırken çökme sorunu düzeltildi",
-                  "Sanal Oda: 3B odada köpek ve kedi ekle, yavru ısırması senaryosunu dene"
-              ]
+  "version": "1.0.4",
+  "apk": "https://github.com/apobaba12/dostunu-tani-surumler/releases/download/v1.0.4/dostunu-tani-1.0.4.apk",
+  "notes": [
+    "Birden çok dost ekleyebilirsin",
+    "Yeni 5 sekme: Bugün, Eğitim, Sorunlar, Sağlık, Profil",
+    "Kimlik kartı: fotoğraf, doğum tarihi, kilo takibi"
+  ]
 }
