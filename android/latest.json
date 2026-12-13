@@ -1,10 +1,11 @@
 {
-    "version":  "1.0.6",
-    "apk":  "https://github.com/apobaba12/dostunu-tani-surumler/releases/download/v1.0.6/dostunu-tani-1.0.6.apk",
+    "version":  "1.0.7",
+    "apk":  "https://github.com/apobaba12/dostunu-tani-surumler/releases/download/v1.0.7/dostunu-tani-1.0.7.apk",
     "notes":  [
-                  "Eğitimlerde ders videosu (Otur, 1. yıldız)",
-                  "Daha sade eğitim ekranı: ipuçları ve kaynaklar katlanır",
-                  "Klikçi ya da \u0027evet\u0027 sözü seçimi",
-                  "Click\u0027i ve ödülü azaltma rehberi"
+                  "2 yeni köpek eğitimi: Acil dur, Uzaktan komut",
+                  "Eğitimlere eklendi: mama kabı başında bekleme, dönme numarası, minderine gönderme, tırnak kesme ve fön makinesine alıştırma",
+                  "Kedi beden dili: korku basamakları",
+                  "Bunu yiyebilir mi: kedi, köpek, kuş ve tavşan için 130\u0027dan fazla yeni cevap",
+                  "Kriz kartlarında uzman incelemesi notu"
               ]
 }
