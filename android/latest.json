@@ -1,7 +1,10 @@
 {
-  "version": "1.0.10",
-  "apk": "https://github.com/apobaba12/dostunu-tani-surumler/releases/download/v1.0.10/dostunu-tani-1.0.10.apk",
-  "notes": [
-    "Sanal oda testi: yeni şirin köpek (renkli, kendi başına geziyor)"
-  ]
+    "version":  "1.0.11",
+    "apk":  "https://github.com/apobaba12/dostunu-tani-surumler/releases/download/v1.0.11/dostunu-tani-1.0.11.apk",
+    "notes":  [
+                  "Ana menü artık 3D salon",
+                  "Kriz kartları çevrilebilir kart oldu",
+                  "Odalar yeni görünümüyle tek seferde açılır",
+                  "Çökme raporu (Ayarlar\u0027dan kapatılabilir)"
+              ]
 }
